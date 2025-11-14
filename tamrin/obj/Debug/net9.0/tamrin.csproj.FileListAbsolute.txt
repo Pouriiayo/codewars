@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\tamrin\tamrin\bin\Debug\net9.0\tamrin.exe
+C:\Users\user\source\repos\tamrin\tamrin\bin\Debug\net9.0\tamrin.deps.json
+C:\Users\user\source\repos\tamrin\tamrin\bin\Debug\net9.0\tamrin.runtimeconfig.json
+C:\Users\user\source\repos\tamrin\tamrin\bin\Debug\net9.0\tamrin.dll
+C:\Users\user\source\repos\tamrin\tamrin\bin\Debug\net9.0\tamrin.pdb
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.AssemblyInfo.cs
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.dll
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\refint\tamrin.dll
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.pdb
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\tamrin.genruntimeconfig.cache
+C:\Users\user\source\repos\tamrin\tamrin\obj\Debug\net9.0\ref\tamrin.dll
