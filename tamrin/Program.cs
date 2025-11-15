@@ -1,4 +1,4 @@
-﻿using System.Numerics;
+using System.Numerics;
 using System.Runtime.Intrinsics.X86;
 
 string user = Console.ReadLine();
@@ -37,27 +37,22 @@ if (IsPrime(num2))
     num2M.Add(num2);
 }
 
-if (IsPrime(num1) && IsPrime(num2))
+
+foreach (var item in num1M)
 {
-    Console.WriteLine($"{num1} / {num2}");
-}
-else
-{
-    foreach (var item in num1M)
+    foreach (var key in num2M)
     {
-        foreach (var key in num2M)
+        if (item == key)
         {
-            if (item == key)
-            {
-                BMM.Add(key);
-            }
+            BMM.Add(key);
         }
     }
-    num1 = num1 / BMM[BMM.Count - 1];
-    num2 = num2 / BMM[BMM.Count - 1];
-
-    Console.WriteLine($"{num1} / {num2}");
 }
+
+num1 = num1 / BMM[BMM.Count - 1];
+num2 = num2 / BMM[BMM.Count - 1];
+
+Console.WriteLine($"{num1} / {num2}");
 
 bool IsPrime(int num)
 {
